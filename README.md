@@ -51,3 +51,6 @@ A responsive multi-section landing page for the **Triple Peaks Library**, built 
 - **Styling**: Custom typography, background images, hover effects
 - **UX/UI**: Accessible forms, clear navigation, structured content
 - **Version Control**: Git & GitHub
+
+## Deployment
+- sarastriplepeakslibrary.netlify.app
