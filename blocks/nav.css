@@ -1,0 +1,44 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+.nav__logo {
+  width: 57px;
+  height: 80px;
+}
+
+.nav__links {
+  display: flex;
+  column-gap: 20px;
+  list-style-type: none;
+  margin-top: 8px;
+  /* margin-bottom: 0; */
+  padding: 0;
+}
+
+.nav__link {
+  color: #000000;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav__link:hover {
+  color: #d35722;
+  cursor: pointer;
+}
+
+@media (max-width: 767px) {
+  .nav {
+    margin-top: 16px;
+  }
+
+  .nav__logo {
+    width: 43px;
+    height: 60px;
+  }
+
+  .nav__link {
+    font-size: 0.7em;
+  }
+}
